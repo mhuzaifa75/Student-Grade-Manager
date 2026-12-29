@@ -53,6 +53,7 @@ string ask(const string& label) {
 }
 
 int main() {
+    cout << "Welcome to Student Grade Manager\n";
     GradeBook book;
 
     while (cin) {
